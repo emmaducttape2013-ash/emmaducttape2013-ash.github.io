@@ -1,0 +1,24 @@
+project:
+  type: website
+
+website:
+  navbar:
+    background: "#B4A0E5"
+    foreground: "#252A38"
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+      - href: krew.qmd
+        text: The Kitties
+      - research.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+    css: styles.css
+    toc: true
+    anchor-sections: false
+
+

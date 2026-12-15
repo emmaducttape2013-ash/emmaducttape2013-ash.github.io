@@ -1,0 +1,73 @@
+---
+title: "Kitty Krew"
+page-layout: full
+---
+
+<div>
+  <h2>Meet the Babies!</h2>
+  <p style="text-align: center;">
+    <a href="#binx" class="plain-link">Binx</a>
+    <a href="#annie" class="plain-link">Annie</a>
+    <a href="#ruby" class="plain-link">Ruby</a>
+    <a href="#billy" class="plain-link">Billy</a>
+    <a href="#percy" class="plain-link">Percy</a>
+  </p>
+</div>
+
+<div class="kitty-card">
+  <h3 class="mine" id="binx">Binx</h3>
+  
+  <img src="images/binx.jpeg" alt="Picture of Binx" width="250">
+  <p><em>Known Aliases:</em></p>
+  <ul>
+    <li>The Panther</li>
+    <li>The Shadow</li>
+    <li>Dumbass</li>
+  </ul>
+</div>
+
+<div class="kitty-card">
+  <h3 class="mine" id="annie">Annie</h3>
+  <img src="images/annie.jpeg" alt="Picture of Annie" width="250">
+  <p><em>Known Aliases:</em></p>
+  <ul>
+    <li>2-Cell Annie</li>
+    <li>Annie-Bananie</li>
+    <li>Gremlin/Goblin</li>
+  </ul>
+</div>
+
+<div class="kitty-card">
+  <h3 id="ruby">Ruby</h3>
+  <img src="images/ruby.jpeg" alt="Picture of Ruby" width="250">
+  <p><em>Known Aliases:</em></p>
+  <ul>
+    <li>Momma</li>
+    <li>The Queen</li>
+    <li>Just the bestest girl in the whole world who's never done anything wrong ever</li>
+  </ul>
+</div>
+
+<div class="kitty-card">
+  <h3 id="billy">Billy</h3>
+  <img src="images/billy.jpeg" alt="Picture of Billy" width="250">
+  <p><em>Known Aliases:</em></p>
+  <ul>
+    <li>King</li>
+    <li>Tiger</li>
+    <li>Lil' Bastard</li>
+  </ul>
+</div>
+
+<div class="kitty-card">
+  <h3 id="percy">Percy</h3>
+  <img src="images/percy.jpeg" alt="Picture of Percy" width="250">
+  <p><em>Known Aliases:</em></p>
+  <ul>
+    <li>Little Distinguished Gentleman</li>
+    <li>Perseus</li>
+    <li>Crybaby</li>
+  </ul>
+</div>
+
+<a href="https://beamish-crepe-2420dd.netlify.app/" target="_blank" rel="noopener">Check out my other works</a>
