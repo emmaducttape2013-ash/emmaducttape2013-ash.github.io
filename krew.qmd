@@ -32,8 +32,8 @@ page-layout: full
   <p><em>Known Aliases:</em></p>
   <ul>
     <li>2-Cell Annie</li>
-    <li>Annie-Bananie</li>
-    <li>Gremlin/Goblin</li>
+    <li>Annie-bananie</li>
+    <li>Psycho Annie</li>
   </ul>
 </div>
 
