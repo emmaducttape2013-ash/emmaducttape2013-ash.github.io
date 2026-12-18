@@ -8,10 +8,11 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
       - href: krew.qmd
         text: The Kitties
       - research.qmd
+      - href: mead.qmd
+        text: Mead Journal
 
 format:
   html:

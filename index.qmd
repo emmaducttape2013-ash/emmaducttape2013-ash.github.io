@@ -18,3 +18,10 @@ title: "Emma's Corner of the Internet"
   <h3>The Krew</h3>
 </a>
 ```
+
+```{=html}
+<a href="mead.html" class="intro plain-link">
+  <img src="images/honey.png" alt="honey outline" width="50">
+  <h3>Mead Making Journal</h3>
+</a>
+```
