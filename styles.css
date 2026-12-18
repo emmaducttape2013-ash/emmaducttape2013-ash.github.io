@@ -22,10 +22,16 @@ h3 {
   font-family: "Courier New", monospace;
 }
 
+h5 {
+  color: white;
+  font-family: "Courier New";
+  font-size: 30px;
+}
+
 p {
   color: #F0EDF7;
   font-size: 20px;
-  font-family: "Bradley Hand", cursive;
+  font-family: "Arial", cursive;
 }
 
 body {
@@ -33,7 +39,7 @@ body {
 }
 
 .kitty-card {
-  background: radial-gradient(circle, #FFd1dc, #d5c2f0);
+  background: radial-gradient(circle, #FFd1dc, #B4A0E5);
   border: 2px solid #38c6e6;
   border-radius: 50px;
   padding: 20px;
