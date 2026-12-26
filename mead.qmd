@@ -10,18 +10,18 @@ toc: false
 
 I bought the equipment to start brewing mead! I'm starting with micro-batches, so I'll be using a quart mason jar. I got an airlock to fit that size, as well as the special yeast, a racking siphon, and honey so I didn't have to go to the store 😁. It should be arriving on Sunday.
 
-![Screenshot of Amazon Order](images/amazon_order.png)
+![Screenshot of Amazon Order](images/mead_photos/amazon_order.png)
 
-##### 12/17/26 Thursday
+##### 12/20/26 Sunday
 
 The mead-making supplies have been delivered!! I am currently not at the apartment to receive them, but I am very excited to get that set up tomorrow to start fermenting over Christmas
 
-![Screenshot of Delivery](images/amazon_delivery.jpeg){width=40% height=auto fig-align="left"} 
+![Screenshot of Delivery](images/mead_photos/amazon_delivery.jpeg){width=40% height=auto fig-align="left"} 
 
 ##### 12/21/26 Monday
 
 I have set up the fermentation jar for my mead!! I'm going to let it sit over Christmas and see how it looks when I get back next Monday!
 
 
-![Picture of Mead Set-Up](images/mead_setup.jpeg){width=40% height=auto fig-align="left"}
+![Picture of Mead Set-Up](images/mead_photos/mead_setup.jpeg){width=40% height=auto fig-align="left"}
 
