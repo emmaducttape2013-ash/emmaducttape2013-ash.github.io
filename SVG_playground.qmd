@@ -1,0 +1,70 @@
+---
+title: "SVG Playground"
+toc: false
+---
+
+```{=html}
+<div style="background-color: #e6e6fa;">
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="-21 -21 42 42"
+     style="display: block; margin: 0 auto;
+            max-width: 100%; height: auto;">
+
+  <defs>
+    <pattern id="grid"
+             width="1"
+             height="1"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M 1 0 H 0 V 1"
+            fill="none"
+            stroke="gray"
+            stroke-width="0.1" />
+
+    </pattern>
+  </defs>
+
+  <rect x="-20" y="-20"
+        width="40" height="40"
+        fill="url(#grid)"
+        stroke="gray"
+        stroke-width="0.1" />
+  <line x1="-20" y1="0" x2="20" y2="0" stroke="black" stroke-width="0.125"/>
+  <line x1="0" y1="-20" x2="0" y2="20" stroke="black" stroke-width="0.125"/>
+        
+  <path d="M 3 -15
+           C 3 -14 3 -14 0 -10
+           C -4 -6 -4 -4 0 0 
+           C 3 2 3 4 3 6"
+        fill="none"
+        stroke="magenta"
+        stroke-width="0.1"
+        stroke-linecap="round"/>
+    
+    <!-- <circle cx=3 cy=-12 r=0.125 fill=red />
+    <line x1=3 y1=-15 x2=3 y2=-12 stroke=red stroke-width=0.1 />
+    <circle cx=3 cy=-12 r=0.125 fill=blue />
+    <line x1=0 y1=-10 x2=3 y2=-12 stroke=blue stroke-width=0.1 -->
+    
+    <path d="M -3 -16
+             C -3 -14 -3 -12 0 -10
+             C 4 -6 4 -4 0 0 
+             C -3 2 -3 6 -3 6"
+        fill="none"
+        stroke="#06444E"
+        stroke-width="0.1"
+        stroke-linecap="round"/>
+    
+    <line x1=10 y1=0 x2=12 y2=-2
+          fill="none"
+          stroke="black"
+          stroke-width="0.1" />
+
+<line x1=12 y1=-2 x2=14 y2=0
+          fill="none"
+          stroke="black"
+          stroke-width="0.1" />
+
+</svg>
+</div>
+```

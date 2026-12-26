@@ -5,23 +5,25 @@ title: "Emma's Corner of the Internet"
 <h2>Join me as I journey through life, PhD and everything that comes along with it</h2>
 
 ```{=html}
+<div class="grid-container"> 
 <a href="research.html" class="intro plain-link">
   <img src="images/dna.png" alt="dna clipart" width="50">
   <h3>Research</h3>
 </a>
-```
 
-
-```{=html}
 <a href="krew.html" class="intro plain-link">
   <img src="images/cat.png" alt="cat outline" width="50">
   <h3>The Krew</h3>
 </a>
-```
 
-```{=html}
 <a href="mead.html" class="intro plain-link">
   <img src="images/honey.png" alt="honey outline" width="50">
   <h3>Mead Making Journal</h3>
 </a>
+
+<a href="recipes.html" class="intro plain-link">
+  <img src="images/recipe_book.png" alt="outline of book" width="50">
+  <h3>Recipe Book</h3>
+</a>
+</div>
 ```

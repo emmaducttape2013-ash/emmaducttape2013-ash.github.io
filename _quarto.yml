@@ -13,6 +13,10 @@ website:
       - research.qmd
       - href: mead.qmd
         text: Mead Journal
+      - href: recipes.qmd
+        text: Recipe Book
+      - href: SVG_playground.qmd
+        text: SVG
 
 format:
   html:

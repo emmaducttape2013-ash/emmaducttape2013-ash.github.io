@@ -13,7 +13,7 @@ page-layout: full
     <a href="#percy" class="plain-link">Percy</a>
   </p>
 </div>
-
+<div class="grid-container">
 <div class="kitty-card">
   <h3 class="mine" id="binx">Binx</h3>
   
@@ -68,6 +68,7 @@ page-layout: full
     <li>Perseus</li>
     <li>Crybaby</li>
   </ul>
+</div>
 </div>
 
 <a href="https://beamish-crepe-2420dd.netlify.app/" target="_blank" rel="noopener">Check out my other works</a>

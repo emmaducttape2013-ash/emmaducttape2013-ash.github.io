@@ -1,0 +1,5 @@
+---
+title: "Recipes"
+subtitle: "My collection of recipes"
+toc: false
+---
