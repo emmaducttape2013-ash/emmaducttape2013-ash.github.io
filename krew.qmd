@@ -71,4 +71,4 @@ page-layout: full
 </div>
 </div>
 
-<a href="https://beamish-crepe-2420dd.netlify.app/" target="_blank" rel="noopener">Check out my other works</a>
+<a href="https://emmaducttape2013-ash.github.io/Fallout_Roundtable/" target="_blank" rel="noopener">Check out my other works</a>

@@ -2,6 +2,7 @@ project:
   type: website
 
 website:
+  favicon: "images/f1.png"
   navbar:
     background: "#B4A0E5"
     foreground: "#252A38"

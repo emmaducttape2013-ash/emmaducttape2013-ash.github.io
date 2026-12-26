@@ -1,5 +1,13 @@
 ---
 title: "Recipes"
-subtitle: "My collection of recipes"
 toc: false
 ---
+
+<style>
+body {
+  background-image: url('images/ruby.jpeg');
+  background-size: 75%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+</style>
