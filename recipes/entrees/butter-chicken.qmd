@@ -39,6 +39,7 @@ toc: false
   <li class="highlight">1.25 tsp salt</li>
   <li class="highlight">1 c heavy cream</li>
   <li class="highlight">1 tbsp sugar</li>
+</ul>
 </div>
 </div>
 

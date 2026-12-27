@@ -26,7 +26,6 @@ toc: false
   <li class="highlight">2 tsp cornstarch</li>
   <li class="highlight">1 tbsp peanut butter</li>
   <li class="highlight">1 tbsp honey</li>
-
 </ul>
 </div>
 <div>
@@ -37,6 +36,7 @@ toc: false
   <li class="highlight">1 bunch green onion</li>
   <li class="highlight">1 small head cabbage</li>
   <li class="highlight">1/4 c roasted peanuts</li>
+</ul>
 </div>
 </div>
 
