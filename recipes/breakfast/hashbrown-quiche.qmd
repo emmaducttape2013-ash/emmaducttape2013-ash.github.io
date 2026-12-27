@@ -1,0 +1,58 @@
+---
+css: hashbrown-quiche.css
+toc: false
+---
+
+<h1 class="outlined-text">Hashbrown Quiche</h1>
+<p><span class="highlight">Ingredients </span></p>
+<div class="ingredients-grid">
+<div>
+<p><span class="highlight">Hashbrown Crust</span></p>
+<ul>
+  <li class="highlight">20 oz refrigerated hash browns</li>
+  <li class="highlight">1/2 c white cheddar, shredded</li>
+  <li class="highlight">1/2 tsp salt</li>
+  <li class="highlight">1/4 tsp black pepper</li>
+</ul>
+</div>
+
+<div>
+<p><span class="highlight">Egg Filling</span></p>
+<ul>
+  <li class="highlight">3 green onions, thinly sliced</li>
+  <li class="highlight">6 large eggs</li>
+  <li class="highlight">1/2 c heavy cream</li>
+  <li class="highlight">5 pieces of bacon, cooked and chopped</li>
+  <li class="highlight">1.5 c white cheddar, shredded</li>
+</ul>
+</div>
+
+<div>
+<p> </p>
+<ul>
+  <li class="highlight">1 tsp thyme</li>
+  <li class="highlight">salt and pepper to taste</li>
+  <li class="highlight">1 tsp chives for garnish</li>
+</ul>
+</div>
+
+</div>
+
+<p><span class="highlight">Instructions</span></p>
+
+<ol>
+  <li class="highlight">Place hashbrowns in a large mixing bowl. Add cheddar, salt and pepper and stir together.</li>
+  <li class="highlight">Lightly grease a 9" springform pan with cooking spray and evenly press the hash brown mixture into the bottom and sides of the pan, making sure you don’t have any holes within the crust</li>
+  <li class="highlight">Place pan in the freezer and freeze for at least one hour</li>
+  <li class="highlight">Preheat oven to 425 degrees Fahrenheit</li>
+  <li class="highlight">Place frozen crust in the oven and par-bake for 25-30minutes. Remove from oven and cool slightly</li>
+  <li class="highlight">In a large mixing bowl, combine eggs and cream. Whisk together until combined. Add remaining ingredients and stir together until mixed up. Season with salt and pepper</li>
+  <li class="highlight">Pour filling mixture into the par-baked crust and place into the oven</li>
+  <li class="highlight">Lower oven temperature to 375 degrees Fahrenheit and bake the quiche for 30 minutes or until the eggs have set</li>
+  <li class="highlight">Remove quiche from oven and run a paring knife around the perimeter of the springform pan. Loosen springform pan from sides of quiche.</li>
+  <li class="highlight">Slice quiche into wedge, top with chopped chives</li>
+</ol>
+
+<a href="Hashbrown Quiche Recipe.png"
+  download="Hashbrown Quiche Recipe.png"
+  class="download-btn">↓ Download Recipe Here</a>
