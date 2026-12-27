@@ -122,8 +122,6 @@ body {
   gap: 16px;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap');
-
 .recipe-cate-card {
   display: block;
   font-family: "Berkshire Swash";
