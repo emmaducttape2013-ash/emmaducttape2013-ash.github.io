@@ -1,0 +1,55 @@
+---
+css: lemon-butter-chicken.css
+toc: false
+---
+
+<h1 class="outlined-text">Lemon Butter Chicken</h1>
+<p><span class="highlight"> Ingredients </span></p>
+<div class="ingredients-grid">
+<div>
+<ul>
+  <li class="highlight">2 large chicken breasts</li>
+  <li class="highlight">1 tbsp olive oil</li>
+<p><span class="highlight">For the Egg Mixture</span></p>
+  <li class="highlight">2 large eggs</li>
+  <li class="highlight">1 garlic clove</li>
+  <li class="highlight"> 1/2 tsp Italian seasoning</li>
+  <li class="highlight"> 1/2 tsp salt</li>
+  <li class="highlight"> 1/4 tsp white pepper</li>
+</ul>
+</div>
+<div>
+<p><span class="highlight">For Parmesan Breading</span></p>
+<ul>
+  <li class="highlight">1 cup of grated Parmesan cheese</li>
+  <li class="highlight"> 3 tbsp flour</li>
+</ul>
+</div>
+<div>
+<p><span class="highlight">For the Sauce</span></p>
+<ul>
+  <li class="highlight">2 tbsp butter</li>
+  <li class="highlight">1 tbsp flour</li>
+  <li class="highlight">2 garlic cloves</li>
+  <li class="highlight">1/4 cup lemon juice</li>
+  <li class="highlight">1/2 cup chicken broth</li>
+  <li class="highlight">1/4 cup heavy whipping cream</li>
+  <li class="highlight">1/4 tsp white pepper</li>
+</ul>
+</div>
+</div>
+
+<p><span class="highlight">Instructions</span></p>
+
+<ol>
+  <li class="highlight">Cut chicken in half lengthwise twice for a total of 8 pieces</li>
+  <li class="highlight">Whisk together egg mixture ingredients in bowl. In separate bowl, combine parmesan breading mixture. Dip chicken in egg mixture, then parmesan mixture.</li>
+  <li class="highlight"> In large skillet, hear enough oil to cover bottom of the pan. Cook chicken until golden and crispy.</li>
+  <li class="highlight">Remove chicken from pan. In same pan, melt butter. Add garlic and saute until fragrant. Add flour to make roux.</li>
+  <li class="highlight">Add chicken broth, lemon juice, and heavy whipping cream. Add white pepper and mix together. Let sauce thicken.</li>
+  <li class="highlight">Serve chicken with lemon butter sauce on top.</li>
+</ol>
+
+<a href="Lemon Butter Chicken Recipe.png"
+  download="Lemon Butter Chicken Recipe.png"
+  class="download-btn">↓ Download Recipe Here</a>

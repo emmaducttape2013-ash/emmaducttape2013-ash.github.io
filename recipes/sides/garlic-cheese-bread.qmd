@@ -1,0 +1,57 @@
+---
+css: garlic-cheese-bread.css
+toc: false
+---
+
+<h1 class="outlined-text">Garlic Cheese Bread</h1>
+<p><span class="highlight"> Ingredients </span></p>
+<div class="ingredients-grid">
+<div>
+<ul>
+  <li class="highlight">293 g all purpose flour</li>
+  <li class="highlight">5 g instant yeast</li>
+  <li class="highlight">6-7 g garlic salt (or garlic powder and salt)</li>
+  <li class="highlight">270 g warm water</li>
+</ul>
+</div>
+
+<div>
+<ul>
+  <li class="highlight">Garlic olive oil</li>
+  <li class="highlight">45 g shredded cheddar</li>
+  <li class="highlight">20 g grated parmesan</li>
+  <li class="highlight">Grated parmesan for for top</li>
+</ul>
+</div>
+
+<div>
+<ul>
+  <li class="highlight">2 tbsp butter</li>
+  <li class="highlight">Dried parsely</li>
+  <li class="highlight">Garlic powder</li>
+</ul>
+</div>
+
+</div>
+
+<p><span class="highlight">Instructions</span></p>
+
+<ol>
+  <li class="highlight">Mix flour, salt and yeast together</li>
+  <li class="highlight">Add warm water and mix until sticky dough forms. Dough hydration is ~92%, so dough will seem very sticky.</li>
+  <li class="highlight">Cover with saran wrap and let rise at least 1 hour.</li>
+  <li class="highlight">After dough has risen, drizzle olive oil on top of dough. Start adding cheese bit by bit. Add some cheese, then take dough from bowl edge and bring to middle, folding in cheese. Continue until all cheese has been added and distributed throughout the dough</li>
+  <li class="highlight">Let dough rise again for at least 1 hour</li>
+  <li class="highlight">During the second rise, preheat the oven to 450 degrees. Put the dutch oven with lid in the oven while it is heating.</li>
+  <li class="highlight">After dough has risen, pull dutch oven out of the oven and line bottom with parchment paper. Drizzle more olive oil on the bottom of the pan, enough to cover.</li>
+  <li class="highlight">Fold dough a few more times and carefully put into the dutch oven. Put lid on and put into oven.</li>
+  <li class="highlight">Bake for 15-20min. RESIST THE URGE TO OPEN OVEN TO CHECK IT.</li>
+  <li class="highlight">Take lid off and sprinkle parmesan on top. Bake for another 7-10 minutes, until top has browned.</li>
+  <li class="highlight">During uncovered baking time, melt butter with parsely and garlic powder (measure with your heart)</li>
+  <li class="highlight">Take out of oven and move the bread to a cooling rack. Make sure to remove the parchment paper. Brush top of bread with the melted butter mixture.</li>
+  <li class="highlight">Let cool 20-30min, then enjoy!</li>
+</ol>
+
+<a href="Garlic Cheese Bread Recipe.png"
+  download="Garlic Cheese Bread Recipe.png"
+  class="download-btn">↓ Download Recipe Here</a>

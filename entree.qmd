@@ -1,0 +1,27 @@
+---
+title: "Entrees"
+toc: false
+---
+
+```{=html}
+<h2 style="text-align: left; text-indent: 40px;">B</h2>
+<a href="recipes/entrees/butter-chicken.html" class="recipe-card plain-link">
+    <p>Butter Chicken</p>
+</a>
+<h2 style="text-align: left; text-indent: 40px;">C</h2>
+<a href="recipes/entrees/chicken-marsala.html" class="recipe-card plain-link">
+    <p>Chicken Marsala</p>
+</a>
+<h2 style="text-align: left; text-indent: 40px;">L</h2>
+<a href="recipes/entrees/lemon-butter-chicken.html" class="recipe-card plain-link">
+    <p>Lemon Butter Chicken</p>
+</a>
+<h2 style="text-align: left; text-indent: 40px;">P</h2>
+<a href="recipes/entrees/pad-see-ew.html" class="recipe-card plain-link">
+    <p>Pad See Ew</p>
+</a>
+<p> </p>
+<a href="recipes/entrees/peanut-chicken-stir-fry.html" class="recipe-card plain-link">
+    <p>Peanut Chicken Stir Fry</p>
+</a>
+```

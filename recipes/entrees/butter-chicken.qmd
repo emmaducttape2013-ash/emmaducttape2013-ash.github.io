@@ -1,0 +1,58 @@
+---
+css: butter-chicken.css
+toc: false
+---
+
+<h1 class="outlined-text">Butter Chicken</h1>
+<p><span class="highlight"> Ingredients </span></p>
+<div class="ingredients-grid">
+<div>
+<p><span class="highlight">For the Chicken Marinade</span></p>
+<ul>
+  <li class="highlight">2 large chicken breasts, diced</li>
+  <li class="highlight">1/2c plain yogurt</li>
+  <li class="highlight">1.5 tbsp minced garlic</li>
+  <li class="highlight">1 tbsp minced ginger</li>
+  <li class="highlight">2 tsp garam masala</li>
+  <li class="highlight">1 tsp turmeric</li>
+  <li class="highlight">1 tsp ground cumin</li>
+  <li class="highlight">1 tsp salt</li>
+</ul>
+</div>
+<div>
+<p><span class="highlight">For the Sauce</span></p>
+<ul>
+  <li class="highlight">2 tbsp oil</li>
+  <li class="highlight">2 tbsp butter</li>
+  <li class="highlight">1 large onion, sliced</li>
+  <li class="highlight">1.5 tbsp garlic</li>
+  <li class="highlight">1 tbsp ginger</li>
+  <li class="highlight">1.5 tsp cumin</li>
+</ul>
+</div>
+<div>
+<p> </p>
+<ul>
+  <li class="highlight">1.5 tsp garam masala</li>
+  <li class="highlight">1 tsp ground coriander</li>
+  <li class="highlight">14 oz crushed tomatoes</li>
+  <li class="highlight">1.25 tsp salt</li>
+  <li class="highlight">1 c heavy cream</li>
+  <li class="highlight">1 tbsp sugar</li>
+</div>
+</div>
+
+<p><span class="highlight">Instructions</span></p>
+
+<ol>
+  <li class="highlight">Combine chicken with marinade ingredients. Let marinate at least 30 min or overnight</li>
+  <li class="highlight"> Heat oil and fry chicken in batches to avoid overcrowding until browned</li>
+  <li class="highlight">Heat butter in same pan. Fry onions until they start to sweat. Add garlic and ginger and saute until fragrant</li>
+  <li class="highlight">Add coriander, cumin, and garam masala. Add crushed tomatoes and simmer until sauce becomes deep red in color. </li>
+  <li class="highlight">Remove from heat and blend sauce mixture until smooth. Add water to blend as needed, and work in batches as needed.</li>
+  <li class="highlight">Pour pureed sauce back into pan and add heavy cream and sugar. Add chicken back in and cook until chicken is thoroughly cooked.</li>
+</ol>
+
+<a href="Butter Chicken Recipe.png"
+  download="Butter Chicken Recipe.png"
+  class="download-btn">↓ Download Recipe Here</a>

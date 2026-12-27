@@ -1,0 +1,42 @@
+---
+css: pad-see-ew.css
+toc: false
+---
+<h1 class="outlined-text"> Pad See Ew </h1>
+<p><span class="highlight"> Ingredients </span></p>
+<div class="ingredients-grid">
+<div>
+<ul>
+  <li class="highlight">1.5 tbsp oyster sauce</li>
+  <li class="highlight">1 tbsp soy sauce</li>
+  <li class="highlight">2 tsp rice vinegar</li>
+  <li class="highlight">2 tsp sugar</li>
+</ul>
+</div>
+<div>
+<ul>
+  <li class="highlight">200g wide rice noodles</li>
+  <li class="highlight">2 cloves garlic</li>
+  <li class="highlight">1 c chicken breasts, chopped</li>
+  <li class="highlight">1 large egg</li>
+  <li class="highlight">4 stems chinese broccoli</li>
+</ul>
+</div>
+</div>
+
+<p><span class="highlight"> Instructions </span></p>
+
+<ol>
+  <li class="highlight">Mix sauce ingredients together</li>
+  <li class="highlight">Heat oil in skillet. Cook chicken and garlic</li>
+  <li class="highlight">Remove chicken from pan and add broccoli stems. Add leaves after stems have mostly cooked</li>
+  <li class="highlight">Remove from pan and scramble egg in pan. Remove from pan</li>
+  <li class="highlight">Add oil to pan and heat back up</li>
+  <li class="highlight">Add noodles to pan and sauce. Caramelize noodles in sauce and add rest of ingredients  back into pan</li>
+</ol>
+
+<a href="Pad See Ew.png"
+  download="Pad See Ew Recipe.png"
+  class="download-btn">↓ Download Recipe Here</a>
+
+

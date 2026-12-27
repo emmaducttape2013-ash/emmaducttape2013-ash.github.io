@@ -1,0 +1,45 @@
+---
+css: chicken-marsala.css
+toc: false
+---
+
+<h1 class="outlined-text">Chicken Marsala</h1>
+<p><span class="highlight"> Ingredients </span></p>
+<div class="ingredients-grid">
+<div>
+<ul>
+  <li class="highlight">2 large chicken breasts</li>
+  <li class="highlight">3 tbsp flour</li>
+  <li class="highlight">white pepper</li>
+  <li class="highlight">salt</li>
+  <li class="highlight">1 tbsp oil</li>
+  <li class="highlight">3 tbsp butter</li>
+</ul>
+</div>
+<div>
+<ul>
+  <li class="highlight">8oz mushrooms</li>
+  <li class="highlight">2 cloves of garlic</li>
+  <li class="highlight">2/3 c chicken broth</li>
+  <li class="highlight">2/3 c dry marsala wine</li>
+  <li class="highlight">2/3 c heavy cream</li>
+  <li class="highlight">1 tsp thyme</li>
+</ul>
+</div>
+</div>
+
+<p><span class="highlight"> Instructions </span></p>
+
+<ol>
+  <li class="highlight">Cut chicken lengthwise twice, for a total of 8 pieces</li>
+  <li class="highlight">Mix flour, salt and pepper and coat chicken </li>
+  <li class="highlight">Heat oil and 2 tbsp of butter in a pan. Fry chicken until golden brown and remove from pan</li>
+  <li class="highlight">Add rest of butter to pan and add mushrooms. Cook until mushrooms begin to brown.</li>
+  <li class="highlight">Add garlic and saute until fragrant. Sprinkle small amount of flour into pan</li>
+  <li class="highlight">Add broth, marsala, heavy cream, thyme, 1/4 tsp salt and white pepper. Bring sauce to simmer until thickened.</li>
+  <li class="highlight">Add chicken back into pan and remove from heat</li>
+</ol>
+
+<a href="Chicken Marsala Recipe.png"
+  download="Chicken Marsala Recipe.png"
+  class="download-btn">↓ Download Recipe Here</a>

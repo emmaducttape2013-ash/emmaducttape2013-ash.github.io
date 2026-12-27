@@ -1,0 +1,11 @@
+---
+title: "Sides"
+toc: false
+---
+
+```{=html}
+<h2 style="text-align: left; text-indent: 40px;">G</h2>
+<a href="recipes/sides/garlic-cheese-bread.html" class="recipe-card plain-link">
+    <p>Garlic Cheese Bread</p>
+</a>
+```
